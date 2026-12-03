@@ -1,0 +1,16 @@
+{
+  "name": "playthrough-skills",
+  "owner": {
+    "name": "4567lizhen",
+    "url": "https://github.com/4567lizhen"
+  },
+  "description": "Game design skills: a first-person playthrough that writes only what is on screen, a build plan worked out from it, and reruns that compare versions.",
+  "plugins": [
+    {
+      "name": "playthrough",
+      "source": "./",
+      "description": "Imagined playthroughs for game design: an AI plays your game from its design doc in the first person, writing only what is on screen and what the player does, then works backwards to what to build, and reruns when the design changes.",
+      "version": "0.1.0"
+    }
+  ]
+}

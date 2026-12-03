@@ -1,0 +1,13 @@
+{
+  "name": "playthrough",
+  "version": "0.1.0",
+  "description": "Imagined playthroughs for game design: an AI plays your game from its design doc in the first person, writing only what is on screen and what the player does, then works backwards to what to build, and reruns when the design changes.",
+  "author": {
+    "name": "4567lizhen",
+    "url": "https://github.com/4567lizhen"
+  },
+  "homepage": "https://github.com/4567lizhen/playthrough-skills",
+  "repository": "https://github.com/4567lizhen/playthrough-skills",
+  "license": "MIT",
+  "keywords": ["game-design", "playthrough", "gdd", "player-experience", "prototyping"]
+}
